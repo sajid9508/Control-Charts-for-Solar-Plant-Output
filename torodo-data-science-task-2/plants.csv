@@ -1,0 +1,13 @@
+plant_id,village,block,array_kwp,design_pr,battery_kwh,inverter_model,commissioned_on
+MG-01,Harragarh,Bijakhar,90,0.78,360,Inverter model S-100,2021-03-15
+MG-02,Amlatola,Bijakhar,60,0.77,240,Inverter model S-60,2022-01-20
+MG-03,Palashkhar,Bijakhar,60,0.76,240,Inverter model S-60,2019-11-04
+MG-04,Gondligarh,Kosamdih,80,0.78,320,Inverter model S-100,2021-09-13
+MG-05,Karamkhar,Kosamdih,100,0.79,400,Inverter model S-100,2023-02-27
+MG-06,Sajatola,Kosamdih,120,0.78,480,Inverter model S-100,2020-06-08
+MG-07,Mahuapur,Tendupani,90,0.77,360,Inverter model S-100,2020-12-01
+MG-08,Simardih,Tendupani,80,0.78,320,Inverter model S-100,2022-08-22
+MG-09,Charogarh,Tendupani,120,0.79,480,Inverter model S-100,2023-05-15
+MG-10,Jamunpali,Harrabahar,80,0.77,320,Inverter model S-100,2021-04-19
+MG-11,Karampali,Harrabahar,70,0.76,280,Inverter model S-60,2019-08-26
+MG-12,Sajagarh,Khairwani,110,0.78,440,Inverter model S-100,2022-11-07
