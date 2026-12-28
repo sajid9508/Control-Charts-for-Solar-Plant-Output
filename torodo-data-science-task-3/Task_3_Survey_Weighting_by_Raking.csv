@@ -1,0 +1,19 @@
+Task 3: Survey Weighting by Raking
+
+Block Comparison and Weights (1110 Clean Complete Interviews vs. 18640 Register Accounts)
+Block,Survey Count,Survey Share (%),Register Accounts,Register Share (%),Block Weight (Real / Survey),Representation Status
+Bijakhar,463,41.71%,5210,27.95%,0.6701,Answered too often (over-represented)
+Kosamdih,288,25.95%,4380,23.50%,0.9056,Slightly over-represented
+Tendupani,192,17.30%,3640,19.53%,1.1290,Slightly under-represented
+Harrabahar,99,8.92%,3020,16.20%,1.8166,Answered too little (under-represented)
+Khairwani,68,6.13%,2390,12.82%,2.0930,Answered too little (under-represented)
+Total,1110,100.00%,18640,100.00%,,
+
+Question Result Comparison: Q1 - Share Preferring Digital Payment (Bank Transfer or UPI; n = 1060 valid answers)
+Method,Result (%),95% Confidence Interval,Notes
+Unweighted (raw survey),62.92%,,Draft newsletter figure (~63%); treats every call equally
+Block-weighted only,60.03%,,Adjusts for block share only (-2.89 percentage points)
+Full 4-dimension raking (block + gender + age + appliances),55.65%,51.86% - 59.44%,Matches all four register margins within 0.09% (-7.27 percentage points)
+
+What Changed and Why the Weighted Number Is Fairer
+"In the raw survey, 62.92% of respondents said they prefer to pay digitally, which is where the draft newsletter's 63% figure came from. However, customers near town in Bijakhar made up 41.71% of the calls even though they are only 27.95% of Dhoopkiran's customers, while remote blocks like Harrabahar and Khairwani answered far too little. Giving each block a weight (the real share divided by the survey share) lowers the influence of over-represented areas and raises the voice of under-represented areas, moving digital payment preference down to 60.03%. When we also rake across gender, age band, and appliance band to match the full customer register, the weighted estimate moves 7.27 percentage points lower to 55.65%. This weighted number is fairer because it reflects all 18,640 active customer accounts in their true proportions rather than just the easy-to-reach customers who picked up the phone. Weighting cannot fix bias from customers who had no phone number or zero signal at all, so we should also note that limitation for the board."

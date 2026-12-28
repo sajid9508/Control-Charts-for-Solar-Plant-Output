@@ -1,0 +1,9 @@
+indicator,base,n,unweighted,weighted,ci_low,ci_high,n_eff
+Prefer digital payment (bank or UPI) (%),All valid Q1 respondents (excl. 98/99),1060,62.92,55.65,51.86,59.44,660.2
+Prefer weekly UPI top-ups (%),All valid Q1 respondents (excl. 98/99),1060,41.04,35.29,31.65,38.94,660.2
+Women: prefer digital payment (%),Female account holders with valid Q1 (excl. 98/99),165,53.33,50.62,42.03,59.2,130.2
+Evening supply rating (1-5 mean),All valid Q2 respondents (excl. 98),1059,3.32,3.22,3.14,3.3,660.0
+Evening supply rated Good/Very good (%),All valid Q2 respondents (excl. 98),1059,43.63,40.11,36.37,43.85,660.0
+Power-cut days in last 30 days (mean),Valid Q3 respondents (0-30 days; excl. 99 and >30),1096,1.39,1.7,1.59,1.82,685.9
+Would take appliance loan (%),All valid Q4 respondents (Y/N; excl. 98),1071,48.65,50.48,46.68,54.28,664.9
+Smartphone owners using UPI (%),Smartphone owners (A5=Y) with valid Q5,787,62.01,59.57,55.23,63.92,490.8

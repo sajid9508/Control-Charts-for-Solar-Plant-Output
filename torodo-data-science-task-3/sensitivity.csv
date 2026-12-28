@@ -1,0 +1,33 @@
+left_out_variable,indicator,estimate
+block,Prefer digital payment (bank or UPI) (%),58.33
+block,Prefer weekly UPI top-ups (%),38.3
+block,Women: prefer digital payment (%),49.06
+block,Evening supply rating (1-5 mean),3.3
+block,Evening supply rated Good/Very good (%),43.19
+block,Power-cut days in last 30 days (mean),1.46
+block,Would take appliance loan (%),49.86
+block,Smartphone owners using UPI (%),62.07
+gender,Prefer digital payment (bank or UPI) (%),56.68
+gender,Prefer weekly UPI top-ups (%),35.82
+gender,Women: prefer digital payment (%),48.38
+gender,Evening supply rating (1-5 mean),3.23
+gender,Evening supply rated Good/Very good (%),40.24
+gender,Power-cut days in last 30 days (mean),1.72
+gender,Would take appliance loan (%),48.45
+gender,Smartphone owners using UPI (%),60.08
+age_band,Prefer digital payment (bank or UPI) (%),57.13
+age_band,Prefer weekly UPI top-ups (%),36.72
+age_band,Women: prefer digital payment (%),52.33
+age_band,Evening supply rating (1-5 mean),3.21
+age_band,Evening supply rated Good/Very good (%),39.95
+age_band,Power-cut days in last 30 days (mean),1.69
+age_band,Would take appliance loan (%),50.91
+age_band,Smartphone owners using UPI (%),58.95
+appliance_band,Prefer digital payment (bank or UPI) (%),57.36
+appliance_band,Prefer weekly UPI top-ups (%),35.84
+appliance_band,Women: prefer digital payment (%),51.18
+appliance_band,Evening supply rating (1-5 mean),3.23
+appliance_band,Evening supply rated Good/Very good (%),40.45
+appliance_band,Power-cut days in last 30 days (mean),1.64
+appliance_band,Would take appliance loan (%),50.57
+appliance_band,Smartphone owners using UPI (%),59.92

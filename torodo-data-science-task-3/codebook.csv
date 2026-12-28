@@ -1,0 +1,19 @@
+column,question,type,allowed_values,special_codes,notes
+resp_id,,text,R-0001 to R-1173,,One row per call that reached the customer. Assigned in call order.
+account_no,,text,DK-<block code>-<number>,,The customer's account number. Same account = same account_no.
+call_date,,date,2026-10-05 to 2026-10-24,,No calls on Sundays.
+interviewer_id,,text,INT-01 to INT-08,,
+status,,text,complete / partial,,Partial = call dropped after Q1.
+call_duration_sec,,integer,seconds,,
+block,,text,"Bijakhar, Kosamdih, Tendupani, Harrabahar, Khairwani",,Typed by hand.
+village_code,,text,<block code>-<number>,,
+gender,A1,text,Female / Male,,Gender of the account holder.
+age_years,A2,integer,18 and above,,
+appliances,A3,integer,number of electric appliances (all lights count as one),,
+connected_since_year,A4,integer,year,,
+has_smartphone,A5,text,Y / N,,
+q1_payment_pref,Q1,integer,1 / 2 / 3,98 = don't know; 99 = refused,
+q2_evening_supply_rating,Q2,integer,1 to 5,98 = don't know,Blank if the interview is partial.
+q3_outage_days,Q3,integer,0 to 30,99 = refused,Blank if the interview is partial.
+q4_appliance_loan_interest,Q4,text,Y / N,98 = don't know,Blank if the interview is partial.
+q5_uses_upi,Q5,text,Y / N,,Asked only if has_smartphone = Y. Blank if the interview is partial.

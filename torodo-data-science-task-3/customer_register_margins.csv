@@ -1,0 +1,15 @@
+dimension,category,accounts
+block,Bijakhar,5210
+block,Kosamdih,4380
+block,Tendupani,3640
+block,Harrabahar,3020
+block,Khairwani,2390
+gender,Female,5557
+gender,Male,13083
+age_band,18-29,2275
+age_band,30-44,7230
+age_band,45-59,7122
+age_band,60+,2013
+appliance_band,1-2,8382
+appliance_band,3-5,8499
+appliance_band,6+,1759
