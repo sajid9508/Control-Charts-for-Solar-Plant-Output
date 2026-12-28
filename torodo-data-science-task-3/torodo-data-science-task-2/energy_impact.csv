@@ -1,5 +1,0 @@
-plant_id,period_start,period_end,expected_kwh,estimated_pi_drop,lost_kwh,impact_inr,compared_with
-MG-09,2026-08-13,2026-10-28,33605.7,0.0824,2864.6,95239.0,July baseline (1.003)
-MG-04,2026-08-19,2026-10-28,20788.6,0.0946,1976.9,65398.0,July baseline (1.005)
-MG-06,2026-07-01,2026-10-28,49298.2,0.0594,2929.7,94633.0,Design target (1.000)
-MG-12,2026-09-21,2026-10-05,6092.7,0.0807,494.7,16571.0,July baseline (1.002)
